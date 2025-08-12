@@ -1,0 +1,133 @@
+
+div.wrapper {
+  margin: auto;
+  width: 317px;
+  height: 820px;
+}
+
+.header-content {
+  height: 320px;
+  background-image: url("/src/assets/profile-pic.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem 2.2rem;
+  gap: 0.5rem;
+  background-color: #1A1B21;
+  
+}
+
+.name {
+  margin: 0;
+  color: white;
+  font-weight: 700;
+  font-size: 1.56rem;
+}
+
+.job {
+  color: #F3BF99;
+  font-weight: 400;
+  font-size: 0.81rem;
+  margin: 0;
+}
+
+.website {
+  color: white;
+  font-size: 0.64rem;
+  font-weight: 400;
+  margin: 0;
+}
+
+.contact-btn {
+  padding-block: 0.56rem;
+  width: 115px;
+  border: none;
+  border-radius: 6px;
+  background-repeat: no-repeat;
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+  line-height: 1rem;
+  cursor: pointer;
+}
+
+.contact-btn:hover {
+  opacity: 0.8;
+}
+
+.email-btn {
+  background-color: white;
+  color: #374151;
+  background-image: url("/src/assets/mail-icon.png");
+  background-position: 20% 49%;
+  margin-right: 0.5rem;
+}
+
+.linkedin-btn {
+  background-color: #5093E2;
+  color: white;
+  background-image: url("/src/assets/linkedin-icon.png");
+  background-position: 12% 49%;
+  margin-left: 0.5rem;
+}
+
+.section-title {
+  color: #F5F5F5;
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 0;
+  margin-top: 0.3rem;
+  align-self: flex-start;
+}
+
+.section-txt {
+  color: #DCDCDC;
+  font-size: 0.64rem;
+  font-weight: 400;
+  line-height: 1.5;
+  margin-block: 0.3rem;
+}
+
+.footer-content {
+  background-color: #161619;
+  padding: 1.187rem 4.56rem;
+  display: flex;
+  gap: 1.5rem;
+  border-radius: 0 0 10px 10px;
+  box-shadow: 0 1px 2px;
+}
+
+.social-btn {
+  width: 25px;
+  height: 25px;
+  border: none;
+  background-color: #161619;
+  cursor: pointer;
+}
+
+.social-btn:hover {
+  opacity: 0.8;
+}
+
+.x-btn {
+  background-image: url("/src/assets/x-icon.png");
+}
+
+.f-btn {
+  background-image: url("/src/assets/f-icon.png");
+}
+
+.insta-btn {
+  background-image: url("/src/assets/insta-icon.png");
+}
+
+.git-btn {
+  background-image: url("/src/assets/git-icon.png");
+}
